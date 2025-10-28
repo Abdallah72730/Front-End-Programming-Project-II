@@ -1,0 +1,200 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f9f6;
+  margin: 0;
+  padding: 0;
+}
+
+.section {
+  margin-left: 220px;
+  padding: 40px;
+}
+
+/* Hero Section */
+.hero {
+  background: url("images/hero.png") center/cover no-repeat;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero button {
+  background-color: #fff;
+  color: #2c6e49;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Navigation Menu */
+#navigationMenu {
+  width: 200px;
+  background-color: #2c6e49;
+  color: white;
+  padding: 10px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100%;
+}
+
+#navigationMenu ul {
+  list-style: none;
+  padding: 0;
+}
+
+#navigationMenu li {
+  margin: 15px 0;
+}
+
+#navigationMenu a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Learn Cards */
+#learn {
+  text-align: center;
+  padding: 50px 0 0 0;
+}
+
+#learn h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.learn-carousel {
+  position: relative;
+  display: inline-block;
+  width: 900px;
+  height: 650px;
+  overflow: hidden;
+}
+
+.learn-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  /* background: #fff; */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, opacity 0.6s ease;
+  cursor: pointer;
+}
+
+.learn-card img {
+  width: 90%;
+  border-radius: 10px;
+}
+
+.learn-card h3 {
+  margin: 10px 0 5px;
+}
+
+.learn-card p {
+  font-size: 0.95rem;
+  color: #555;
+  padding: 0 10px 15px;
+}
+
+.learn-card.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.learn-card:hover {
+  transform: scale(1.05);
+}
+
+/* Product Gallery */
+.kit-item {
+  display: inline-block;
+  position: relative;
+  width: 400px;
+  height: 270px;
+  background: #f3f9f6;
+  text-align: center;
+  vertical-align: middle;
+  margin-right: 100px;
+}
+
+.kit-item img {
+  width: 400px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.kit-description {
+  display: none;
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.product-intro {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #222;
+  letter-spacing: 0.3px;
+  line-height: 1.7;
+  font-style: italic;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  transition: color 0.3s ease;
+}
+
+/* FAQ */
+.faq-item {
+  margin: 15px 0;
+}
+
+.answer {
+  display: none;
+  padding: 10px;
+  background: #e8f6ef;
+  border-left: 3px solid #2c6e49;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  #navigationMenu {
+    display: none;
+  }
+
+  .section {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .learn-carousel {
+    width: 100%;
+    height: 400px;
+  }
+
+  .learn-card {
+    height: 100%;
+  }
+  .kit-item {
+    width: 100%;
+    height: auto;
+    margin-right: 0;
+  }
+
+  .hero {
+    height: 320px;
+  }
+}
